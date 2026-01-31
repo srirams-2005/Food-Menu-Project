@@ -1,0 +1,19 @@
+{
+  "menu": [
+    {
+      "category": "veg",
+      "items": [
+        { "name": "Idly", "price": 30, "image": "https://thumbs.dreamstime.com/z/many-idli-idly-chutney-powder-popular-homemade-breakfast-kerala-tamil-nadu-south-india-sri-lanka-arranged-banana-189827476.jpg" },
+        { "name": "Dosa", "price": 40, "image": "https://thumbs.dreamstime.com/z/many-idli-idly-chutney-powder-popular-homemade-breakfast-kerala-tamil-nadu-south-india-sri-lanka-arranged-banana-189827476.jpg" },
+        { "name": "Pongal", "price": 50, "image": "https://thumbs.dreamstime.com/z/many-idli-idly-chutney-powder-popular-homemade-breakfast-kerala-tamil-nadu-south-india-sri-lanka-arranged-banana-189827476.jpg" }
+      ]
+    },
+    {
+      "category": "nonveg",
+      "items": [
+        { "name": "Chicken Biryani", "price": 120, "image": "https://source.unsplash.com/200x150/?biryani" },
+        { "name": "Fish Fry", "price": 150, "image": "https://source.unsplash.com/200x150/?fish-fry" }
+      ]
+    }
+  ]
+}
